@@ -140,14 +140,24 @@ tp-yt-paper-listbox#items yt-formatted-string {
 
 /* User Dropdown */
 .ytmusicMultiPageMenuRendererHost {
-  --yt-sys-color-baseline--call-to-action: var(--accent);
   --yt-endpoint-hover-color: var(--accent-highlight);
-  --yt-sys-color-baseline--outline: transparent;
   background: transparent;
+}
+ytd-active-account-header-renderer,
+.ytmusicMultiPageMenuRendererSections > :not(:last-child),
+.ytmusicMultiPageMenuRendererFooter > *,
+#container.ytd-google-account-header-renderer{
+  border-top: transparent !important;
+  border-bottom: transparent !important;
 }
 
 ytd-simple-menu-header-renderer {
   background: transparent;
+  border-bottom: transparent;
+}
+
+ytd-account-item-renderer[enable-ring-for-active-account] yt-img-shadow.ytd-account-item-renderer {
+  border: 2px solid var(--accent);
 }
 
 ytd-compact-link-renderer {

@@ -32,8 +32,8 @@
   /* Overrides blyrics rules*/
   #layout[player-fullscreened]:not([blyrics-dfs])[show-fullscreen-controls] #blyrics-fs-controls,
   #layout[player-fullscreened]:not([blyrics-dfs])[show-fullscreen-controls] .blyrics-fs-info-actions {
-    opacity: 1;
-    pointer-events: unset;
+    opacity: 1 !important;
+    pointer-events: unset !important;
   }
 } @else {
   #blyrics-fs-controls,

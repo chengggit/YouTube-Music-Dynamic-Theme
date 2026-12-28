@@ -2052,7 +2052,7 @@ ytmusic-app-layout:not([is-mweb-modernization-enabled]):not([player-fullscreened
   box-sizing: border-box;
   padding-top: var(--ytmusic-nav-bar-height) !important;
   padding-left: var(--ytmusic-guide-width) !important;
-  padding-bottom: calc(var(--ytmusic-player-bar-height) + var(--menu-bar-height)) !important;
+  padding-bottom: calc(var(--ytmusic-player-bar-height) + var(--menu-bar-height, 0px)) !important;
 }
 
 ytmusic-player[player-ui-state="MINIPLAYER"] {
@@ -2433,7 +2433,7 @@ body {
   background-color: unset !important;
 }
 #player-page:not([player-fullscreened]) {
-  margin-top: var(--menu-bar-height) !important;
+  margin-top: var(--menu-bar-height, 0px) !important;
 }
 ytmusic-app-layout {
   --ytmusic-nav-bar-height: 64px;
@@ -2467,7 +2467,7 @@ ytmusic-player[player-ui-state="FULLSCREEN"].ytmusic-player-page {
   margin-top: auto !important;
 }
 ytmusic-player-page[player-ui-state="FULLSCREEN"] .content.ytmusic-player-page {
-  margin-top: calc(var(--menu-bar-height, 32px) * -1);
+  margin-top: calc(var(--menu-bar-height, 0px) * -1);
 }
 /* Fix wrong miniplayer position */
 #player.ytmusic-player-page[player-ui-state="MINIPLAYER"] {
@@ -2476,8 +2476,8 @@ ytmusic-player-page[player-ui-state="FULLSCREEN"] .content.ytmusic-player-page {
 }
 
 ytmusic-app #mini-guide.ytmusic-app {
-  top: var(--menu-bar-height) !important;
+  top: var(--menu-bar-height, 0px) !important;
 }
 ytmusic-app tp-yt-app-drawer.ytmusic-app {
-  top: var(--menu-bar-height) !important;
+  top: var(--menu-bar-height, 0px) !important;
 }
