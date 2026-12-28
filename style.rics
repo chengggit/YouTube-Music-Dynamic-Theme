@@ -557,14 +557,24 @@ tp-yt-paper-listbox#items yt-formatted-string {
 
 /* User Dropdown */
 .ytmusicMultiPageMenuRendererHost {
-  --yt-sys-color-baseline--call-to-action: var(--accent);
   --yt-endpoint-hover-color: var(--accent-highlight);
-  --yt-sys-color-baseline--outline: transparent;
   background: transparent;
+}
+ytd-active-account-header-renderer,
+.ytmusicMultiPageMenuRendererSections > :not(:last-child),
+.ytmusicMultiPageMenuRendererFooter > *,
+#container.ytd-google-account-header-renderer{
+  border-top: transparent !important;
+  border-bottom: transparent !important;
 }
 
 ytd-simple-menu-header-renderer {
   background: transparent;
+  border-bottom: transparent;
+}
+
+ytd-account-item-renderer[enable-ring-for-active-account] yt-img-shadow.ytd-account-item-renderer {
+  border: 2px solid var(--accent);
 }
 
 ytd-compact-link-renderer {
@@ -844,12 +854,17 @@ ytmusic-player-bar:has(ytmusic-player-expanding-menu[aria-hidden="false"]) {
 }
 
 /* ========================== SEARCH BOX ========================== */
-ytmusic-search-box .search-box {
-  border-radius: var(--radius-panel) !important;
-  background: var(--ui-contrast) !important;
-  border: var(--ui-border) !important;
-  .yt-icon-shape {
-    color: var(--accent);
+
+ytmusic-search-box {
+  --ytmusic-search-background: transparent;
+
+  .search-box {
+    border-radius: var(--radius-panel) !important;
+    background: var(--ui-contrast) !important;
+    border: var(--ui-border) !important;
+    .yt-icon-shape {
+      color: var(--accent);
+    }
   }
 }
 input.ytmusic-search-box {
@@ -1480,8 +1495,8 @@ tp-yt-paper-button[animated] {
   /* Overrides blyrics rules*/
   #layout[player-fullscreened]:not([blyrics-dfs])[show-fullscreen-controls] #blyrics-fs-controls,
   #layout[player-fullscreened]:not([blyrics-dfs])[show-fullscreen-controls] .blyrics-fs-info-actions {
-    opacity: 1;
-    pointer-events: unset;
+    opacity: 1 !important;
+    pointer-events: unset !important;
   }
 } @else {
   #blyrics-fs-controls,

@@ -1,10 +1,15 @@
 /* ========================== SEARCH BOX ========================== */
-ytmusic-search-box .search-box {
-  border-radius: var(--radius-panel) !important;
-  background: var(--ui-contrast) !important;
-  border: var(--ui-border) !important;
-  .yt-icon-shape {
-    color: var(--accent);
+
+ytmusic-search-box {
+  --ytmusic-search-background: transparent;
+
+  .search-box {
+    border-radius: var(--radius-panel) !important;
+    background: var(--ui-contrast) !important;
+    border: var(--ui-border) !important;
+    .yt-icon-shape {
+      color: var(--accent);
+    }
   }
 }
 input.ytmusic-search-box {
